@@ -1,0 +1,30 @@
+titles:
+- Principal Product Manager
+- Senior Product Manager
+- Product Manager
+- Manager
+
+skills:
+- AI
+- ML
+- platform
+- data
+
+
+locations:
+- Remote
+- United States
+
+
+exclude_keywords:
+- contract
+- intern
+
+
+posted_within_days: 3
+max_jobs_per_email: 7
+
+
+email:
+ from: shushant.agarwal@gmail.com
+ to: shushant.agarwal@gmail.com
